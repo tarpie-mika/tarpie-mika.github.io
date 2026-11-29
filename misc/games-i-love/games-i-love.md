@@ -44,7 +44,7 @@ youarehere:                         ^ you are here
 			<tr>
 				<td style="align-content: start">
 					<div class="boxPink" style="padding-bottom: 5px;">
-						<!--########################################################################################################-->
+<!--#####################################################################################################################################################-->
 						<h1 id="games-i-love-outerWilds" style="margin-top: -5px;"><u>Outer Wilds</u></h1>
 						<h3 style="margin-top: -25px;">... and Echoes of the Eye</h3>
 						<img src="/misc/games-i-love/outerWildsBanner.png" width="700">
@@ -70,7 +70,7 @@ youarehere:                         ^ you are here
 						<br><br><br><br>
 
 						
-						<!--########################################################################################################-->
+<!--#####################################################################################################################################################-->
 						<h1 id="games-i-love-yakuzaLAD"><u>Yakuza: Like a Dragon</u></h1>
 						<h3 style="margin-top: -25px;">... unlikely friendships in lonely times</h3>
 						<img src="/misc/games-i-love/likeADragonBanner.png" width="700">
@@ -94,7 +94,7 @@ youarehere:                         ^ you are here
 						<br><br><br><br>
 
 						
-						<!--########################################################################################################-->
+<!--#####################################################################################################################################################-->
 						<h1 id="games-i-love-minecraft"><u>Minecraft</u></h1>
 						<h3 style="margin-top: -25px;">... the kids yearn for the mines</h3>
 						<img src="/homeMedia/placeholderBanner.png" width="700">
@@ -111,7 +111,7 @@ youarehere:                         ^ you are here
 						<br><br><br><br>
 
 						
-						<!--########################################################################################################-->
+<!--#####################################################################################################################################################-->
 						<h1 id="games-i-love-terraria"><u>Terraria</u></h1>
 						<h3 style="margin-top: -25px;">... a labour of love</h3>
 						<img src="/homeMedia/placeholderBanner.png" width="700">
@@ -121,7 +121,7 @@ youarehere:                         ^ you are here
 
 					</div>
 				</td>
-				<!--##################################### COLUMN SPLIT ###################################################################-->
+<!--############################################################## COLUMN SPLIT #########################################################################-->
 				<td style="align-content: start">
 					<div class="boxPink" style="margin-left: 10px;padding-bottom: 5px;">
 						<h1 id="games-i-love-tunic" style="margin-top: -5px;"><u>Tunic</u></h1>
@@ -152,7 +152,7 @@ youarehere:                         ^ you are here
 						<br><br><br><br>
 
 						
-						<!--########################################################################################################-->
+<!--#####################################################################################################################################################-->
 						<h1 id="games-i-love-factorio"><u>Factorio</u></h1>
 						<h3 style="margin-top: -25px;">... the factory must grow</h3>
 						<img src="/misc/games-i-love/factorioBanner.png" width="700">
@@ -186,7 +186,7 @@ youarehere:                         ^ you are here
 						<br><br><br><br>
 
 						
-						<!--########################################################################################################-->
+<!--#####################################################################################################################################################-->
 						<h1 id="games-i-love-guitarHero"><u>Guitar Hero</u></h1>
 						<h3 style="margin-top: -25px;">... and my taste in music</h3>
 						<img src="/homeMedia/placeholderBanner.png" width="700">
