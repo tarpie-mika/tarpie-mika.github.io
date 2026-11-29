@@ -37,7 +37,7 @@ youarehere:                                   
 			I love making food and experimenting once in a while. Some of this will be my own experiments, some of it will simply be 
 			food others have taught me that I really like and thought you should know. I'll document some of it here and I hope you'll like it! <br>
 			
-			I hope you find the inspiration to try some of these for yourself, or just try your own ideas  :)
+			I hope you'd like to try some of these for yourself, or that you find the inspiration to experiment yourself  :)
 		</div>
 
 		<table cellpadding="0px" cellspacing="0">
