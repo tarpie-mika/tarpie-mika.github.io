@@ -61,7 +61,10 @@ date: 2026-10-26
 
 						So the Danish healthcare system is famous for being essentially free, but its trans care is also, <i>not the best</i>. It is 
 						certainly better than what they have elsewhere, but it is not just informed consent, what a nightmare. But after a year of waiting, 
-						meetings, and coming out to my parents (to great success thankfully), I finally got on oestrogen. At the age of 25. 
+						meetings, and coming out to my parents (to great success, thankfully), I finally got on oestrogen. At the age of 25. And it has been 
+						a weird and wild experience. Having to tell all my friends, colleagues, that was tough. As was hearing them get it wrong over and over 
+						again. My granddad still called me "boy" up until recently. Now he just calls me... nothing really. I don't think I have ever 
+						personally heard him call me "Mika".
 						<br><br><br><br>
 
 
@@ -70,10 +73,22 @@ date: 2026-10-26
 
 						Even before I started oestrogen, as soon as I started identifying as transfem, I found a cornucopia of queer people, and for 
 						some reason, a lot more interest in me. I don't quite get it, cus it was ... a lot. For someone like me who was never really 
-						wanted by others (as far as i know at least), it seemed like I just needed to find my fellow queers. Suddenly I felt like I 
-						belonged, and I could feel that people wanted me there. It was weird. 
+						wanted by others (as far as i know at least), it seemed like I just needed to find my people. Suddenly I felt like I 
+						belonged, and I could feel that people wanted me there. It was weird. I had never felt so wanted before. People were let down 
+						when I was too busy to attend social events. And they found me, not to brag, attractive? Which, as a quiet boy growing up (until you 
+						got to know me at least), I was never the popular one, or felt wanted in that way, so this was new. I still 3 years on don't 
+						always know how to handle it. <br>
+
+						Nowadays, I still have some friends from before my transition, but a lot of my friends are now themselves trans, and the rest is queer 
+						in some other way... most of them at least. I love my silly little life sometimes now. More than I used to at least. I finally know 
+						people who don't just accept me, but <i>get me</i>. And that's really important. Since coming out I've learnt so much about myself 
+						and who I am. And I have learned what it's like to be actually wanted. <br>
+
+						I'm certainly different now. This whole post is a bit of a mess of topics I feel. I find it hard to write something coherent about 
+						a topic that still feels so chaotic in my head. And while I would say that I've changed a lot over the past few years, I'm still 
+						the same dork I was years go... at least to some extent. <br>
 						
-						<!-- despite everything, I'm still me.-->
+						Despite everything, I'm still me.
 					</div>
 				</td>
 				<!--##################################### COLUMN SPLIT ###################################################################-->
